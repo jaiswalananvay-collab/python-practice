@@ -72,4 +72,4 @@ python3 loops/fizz_buzz.py
 
 ## License
 
-This project is available under the [MIT License](LICENSE). Replace `[YOUR NAME]` in the license file with your name before publishing.
+This project is available under the [MIT License](LICENSE).
